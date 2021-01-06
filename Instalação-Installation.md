@@ -1,9 +1,3 @@
-
-
-
-<h2><b>Instalação/Installation</b></h2>
-
-
 Download and install Anaconda Project
 
 - [anaconda.com](https://www.anaconda.com/products/individual#Downloads)
